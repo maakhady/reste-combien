@@ -123,10 +123,15 @@ if (!dansUneApp && 'serviceWorker' in navigator) {
   navigator.serviceWorker.register('service-worker.js');
 }
 
-const installee = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone;
-$('plateforme').textContent = 'Version : ' + (
-  { android: 'app Android', ios: 'app iPhone' }[plateforme] ?? (installee ? 'PWA installée' : 'site web')
-);
+const modeInstalle = window.matchMedia('(display-mode: standalone)');
+function afficherPlateforme() {
+  const installee = modeInstalle.matches || navigator.standalone;
+  $('plateforme').textContent = 'Version : ' + (
+    { android: 'app Android', ios: 'app iPhone' }[plateforme] ?? (installee ? 'PWA installée' : 'site web')
+  );
+}
+modeInstalle.addEventListener('change', afficherPlateforme); // au moment de l'installation
+afficherPlateforme();
 
 dateDuMoment();
 afficher();

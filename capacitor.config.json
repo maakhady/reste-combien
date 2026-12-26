@@ -1,5 +1,8 @@
 {
   "appId": "sn.learning.restecombien",
   "appName": "Reste combien ?",
-  "webDir": "www"
+  "webDir": "www",
+  "plugins": {
+    "SystemBars": { "style": "LIGHT" }
+  }
 }

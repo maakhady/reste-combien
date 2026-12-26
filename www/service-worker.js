@@ -1,6 +1,6 @@
 // Change ce numéro à chaque modification du site,
 // sinon les téléphones gardent l'ancienne version.
-const CACHE = 'reste-combien-v1';
+const CACHE = 'reste-combien-v2';
 const FICHIERS = [
   './', 'index.html', 'style.css', 'calcul.js', 'app.js', 'manifest.json',
   'icons/logo.svg', 'icons/icon-192.png', 'icons/icon-512.png',
